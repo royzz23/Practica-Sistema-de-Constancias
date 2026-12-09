@@ -76,20 +76,17 @@ Cambia las claves antes de usar datos reales. Las cuentas son solo para demostra
 - `config/ejemplo.php`: plantilla de conexión local.
 - `evidencias.md`: guion para ejecutar y documentar las pruebas desde el navegador.
 
-## Git y entrega
+## GitHub
 
-Inicia un repositorio en esta carpeta, registra el commit de entrega y publícalo en tu servicio Git:
+Este proyecto está publicado en https://github.com/royzz23/Practica-Sistema-de-Constancias.
+
+Para obtener una copia con su historial Git, ejecuta:
 
 ```powershell
-git init
-git add .
-git commit -m "Implementa solicitudes de constancias"
+git clone https://github.com/royzz23/Practica-Sistema-de-Constancias.git
+Set-Location .\Practica-Sistema-de-Constancias
 ```
 
-Incluye la URL real del repositorio en la entrega. El enlace y las capturas se agregan después de publicar y ejecutar las pruebas; no se inventan en este paquete.
+Después configura config/config.local.php, carga los archivos SQL si estás usando una base nueva y sigue los pasos de instalación anteriores. Para publicar cambios posteriores desde una copia clonada, usa git add, git commit y git push.
 
-
-## Avisos y documentos
-
-La tabla 
-otificaciones guarda avisos para Secretaría cuando llega una solicitud y para el estudiante cuando se atiende. En una instalación existente, aplica sql/03_notificaciones.sql. El portal revisa avisos periódicamente; la entrega es dentro del sistema, no por correo. El documento imprimible es un modelo demostrativo sin validez oficial.
+config.local.php contiene los datos de conexión locales y está excluido del repositorio. evidencias.md debe completarse con capturas y resultados reales de las pruebas antes de entregar el trabajo.
