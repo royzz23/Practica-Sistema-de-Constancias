@@ -1,0 +1,7 @@
+{
+  "name": "roy-ordonez/caso01-constancias",
+  "description": "Sistema de solicitudes de constancias académicas",
+  "type": "project",
+  "require": { "php": ">=8.1", "ext-pdo": "*", "ext-pdo_mysql": "*" },
+  "autoload": { "psr-4": { "Caso01\\": "src/" } }
+}
