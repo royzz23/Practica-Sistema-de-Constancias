@@ -1,0 +1,9 @@
+/node_modules/
+**/node_modules/
+/vendor/
+**/vendor/
+/config/config.local.php
+**/config.local.php
+/vistas/dist/
+*.log
+/Caso01_Roy_Ordonez/
